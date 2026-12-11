@@ -82,3 +82,19 @@ entries:
     fingerprint: null
     status: active
     raw_rest: "Parse NTLM over HTTP challenge messages by [@b17zr](https://github.com/b17zr)."
+  - id: tools-others-500toolbox-mcp-server
+    url: "https://www.500toolbox.com/api/mcp"
+    title: 500Toolbox MCP Server
+    author:
+      name: "@roxprojects043-crypto"
+      url: "https://github.com/roxprojects043-crypto"
+    category: tools-others
+    type: tool
+    languages: [en]
+    difficulty: intermediate
+    date_added: "2026-12-12"
+    archive_url: null
+    last_checked: null
+    fingerprint: null
+    status: active
+    raw_rest: "Hosted MCP server with security tools for AI agents: ssl-check, hash-text, bcrypt-hash/verify and argon2-hash/verify. Endpoint: https://api.500toolbox.com/api/v1/mcp. Free tier with 100 credits per month plus 200 welcome credits - by [@roxprojects043-crypto](https://github.com/roxprojects043-crypto)."
